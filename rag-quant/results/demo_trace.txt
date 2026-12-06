@@ -1,0 +1,33 @@
+Q: What assumptions does the Black-Scholes model make about the asset price process and trading?
+[answered; generator=extractive; 4 ms]
+A: The Black-Scholes model prices European options under a set of idealized assumptions [C1]. Implied volatility is the volatility value that, when placed in the Black-Scholes formula, reproduces an observed market option price [C2].
+  [C1] The Black-Scholes Option Pricing Model > Model assumptions (black_scholes:s0:0)
+      "The Black-Scholes model prices European options under a set of idealized assumptions. The underlying asset price follows geometric Brownian motion with constant..."
+  [C2] The Black-Scholes Option Pricing Model > Implied volatility and the smile (black_scholes:s3:0)
+      "Implied volatility is the volatility value that, when placed in the Black-Scholes formula, reproduces an observed market option price. If the model held exactly..." 
+
+Q: How does the Parkinson estimator use high and low prices?
+[answered; generator=extractive; 2 ms]
+A: Range-based estimators such as Parkinson use the daily high and low prices in addition to the close [C1]. The high-low range contains information about how far the price traveled within the day, so these estimators can be several times more statistically efficient than the close-to-close approach [C1].
+  [C1] Estimating Volatility from Price Data > Range-based estimators (volatility_estimation:s1:0)
+      "Range-based estimators such as Parkinson use the daily high and low prices in addition to the close. The high-low range contains information about how far the p..." 
+
+Q: Why does spreading money across assets that move differently reduce risk, and what does the optimizer need as inputs?
+[answered; generator=extractive; 3 ms]
+A: The inputs are a vector of expected returns and a covariance matrix of asset returns [C1]. The idea, introduced by Markowitz, shows that diversification lowers risk because assets that do not move perfectly together offset each other [C1].
+  [C1] Portfolio Construction > Mean-variance optimization (portfolio_theory:s0:0)
+      "Mean-variance optimization chooses portfolio weights to maximize expected return for a given level of variance, or equivalently to minimize variance for a targe..." 
+
+Q: How does the Federal Reserve decide the discount rate?
+[answered; generator=extractive; 2 ms]
+A: A European call price depends on five inputs: the current stock price, the strike price, the time to expiry, the risk-free rate, and the volatility of the underlying [C1]. Look-ahead bias occurs when a backtest uses information that would not have been available at the time of the trade, such as a restated financial figure or a closing price used to decide a trade at the open [C2].
+  [C1] The Black-Scholes Option Pricing Model > Pricing formula and inputs (black_scholes:s1:0)
+      "A European call price depends on five inputs: the current stock price, the strike price, the time to expiry, the risk-free rate, and the volatility of the under..."
+  [C2] Backtesting Trading Strategies > Look-ahead and survivorship bias (backtesting:s0:0)
+      "Look-ahead bias occurs when a backtest uses information that would not have been available at the time of the trade, such as a restated financial figure or a cl..." 
+
+Q: What is the recipe for sourdough bread?
+[not_found; generator=extractive; 1 ms]
+A: I could not find this in the document collection.
+  flags: low_retrieval_support 
+

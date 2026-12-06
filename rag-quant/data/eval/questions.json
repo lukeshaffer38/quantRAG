@@ -1,0 +1,317 @@
+[
+ {
+  "question": "What assumptions does the Black-Scholes model make about the asset price process and trading?",
+  "type": "exact",
+  "gold": {
+   "doc": "black_scholes",
+   "heading": "Model assumptions"
+  },
+  "id": "q01"
+ },
+ {
+  "question": "What do delta, gamma, vega and theta measure?",
+  "type": "exact",
+  "gold": {
+   "doc": "black_scholes",
+   "heading": "The Greeks"
+  },
+  "id": "q02"
+ },
+ {
+  "question": "What is implied volatility and what is the volatility smile?",
+  "type": "exact",
+  "gold": {
+   "doc": "black_scholes",
+   "heading": "Implied volatility and the smile"
+  },
+  "id": "q03"
+ },
+ {
+  "question": "How does the Parkinson estimator use high and low prices?",
+  "type": "exact",
+  "gold": {
+   "doc": "volatility_estimation",
+   "heading": "Range-based estimators"
+  },
+  "id": "q04"
+ },
+ {
+  "question": "How does the GARCH(1,1) model forecast variance?",
+  "type": "exact",
+  "gold": {
+   "doc": "volatility_estimation",
+   "heading": "EWMA and GARCH models"
+  },
+  "id": "q05"
+ },
+ {
+  "question": "How is the Sharpe ratio calculated and annualized?",
+  "type": "exact",
+  "gold": {
+   "doc": "portfolio_theory",
+   "heading": "The Sharpe ratio"
+  },
+  "id": "q06"
+ },
+ {
+  "question": "What does Ledoit-Wolf shrinkage do to the covariance matrix?",
+  "type": "exact",
+  "gold": {
+   "doc": "portfolio_theory",
+   "heading": "Estimation error and shrinkage"
+  },
+  "id": "q07"
+ },
+ {
+  "question": "What is the Kelly criterion formula for the optimal bet fraction?",
+  "type": "exact",
+  "gold": {
+   "doc": "position_sizing",
+   "heading": "The Kelly criterion"
+  },
+  "id": "q08"
+ },
+ {
+  "question": "What is expected shortfall and why is it coherent?",
+  "type": "exact",
+  "gold": {
+   "doc": "position_sizing",
+   "heading": "Expected shortfall"
+  },
+  "id": "q09"
+ },
+ {
+  "question": "What is the square-root law of market impact?",
+  "type": "exact",
+  "gold": {
+   "doc": "market_microstructure",
+   "heading": "Market impact and the square-root law"
+  },
+  "id": "q10"
+ },
+ {
+  "question": "What is the null hypothesis of the augmented Dickey-Fuller test?",
+  "type": "exact",
+  "gold": {
+   "doc": "time_series_models",
+   "heading": "Stationarity and unit root tests"
+  },
+  "id": "q11"
+ },
+ {
+  "question": "How is the half-life of mean reversion computed in an Ornstein-Uhlenbeck process?",
+  "type": "exact",
+  "gold": {
+   "doc": "time_series_models",
+   "heading": "Mean reversion and the Ornstein-Uhlenbeck process"
+  },
+  "id": "q12"
+ },
+ {
+  "question": "What is walk-forward validation?",
+  "type": "exact",
+  "gold": {
+   "doc": "backtesting",
+   "heading": "Walk-forward validation"
+  },
+  "id": "q13"
+ },
+ {
+  "question": "What are antithetic variates and control variates?",
+  "type": "exact",
+  "gold": {
+   "doc": "numerical_methods",
+   "heading": "Variance reduction techniques"
+  },
+  "id": "q14"
+ },
+ {
+  "question": "Which finite difference schemes are stable for the Black-Scholes PDE?",
+  "type": "exact",
+  "gold": {
+   "doc": "numerical_methods",
+   "heading": "Finite difference methods"
+  },
+  "id": "q15"
+ },
+ {
+  "question": "Which quantities do I need to know in order to value a European call, and which one can't I just look up?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "black_scholes",
+   "heading": "Pricing formula and inputs"
+  },
+  "id": "q16"
+ },
+ {
+  "question": "How can I turn daily closing prices into a yearly measure of how much a stock fluctuates?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "volatility_estimation",
+   "heading": "Close-to-close estimator"
+  },
+  "id": "q17"
+ },
+ {
+  "question": "Why shouldn't I sample prices every second when measuring variance from high-frequency data?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "volatility_estimation",
+   "heading": "Realized volatility from intraday data"
+  },
+  "id": "q18"
+ },
+ {
+  "question": "Which portfolios offer the best return for each level of risk, and what is the best mix when cash is available?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "portfolio_theory",
+   "heading": "The efficient frontier"
+  },
+  "id": "q19"
+ },
+ {
+  "question": "Why does spreading money across assets that move differently reduce risk, and what does the optimizer need as inputs?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "portfolio_theory",
+   "heading": "Mean-variance optimization"
+  },
+  "id": "q20"
+ },
+ {
+  "question": "Why do professional bettors stake less than the mathematically optimal amount?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "position_sizing",
+   "heading": "Fractional Kelly in practice"
+  },
+  "id": "q21"
+ },
+ {
+  "question": "What single number summarizes the worst loss I should expect on a normal day, and what does it hide?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "position_sizing",
+   "heading": "Value at Risk"
+  },
+  "id": "q22"
+ },
+ {
+  "question": "Why do dealers charge a gap between their buying and selling prices?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "market_microstructure",
+   "heading": "Components of the bid-ask spread"
+  },
+  "id": "q23"
+ },
+ {
+  "question": "If I submit an order that waits at a certain price, who gets filled first when several are waiting?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "market_microstructure",
+   "heading": "The limit order book"
+  },
+  "id": "q24"
+ },
+ {
+  "question": "Why do quotes get wider around earnings releases?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "market_microstructure",
+   "heading": "Adverse selection and informed trading"
+  },
+  "id": "q25"
+ },
+ {
+  "question": "How can I profit when two related stocks drift apart even though neither price is predictable on its own?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "time_series_models",
+   "heading": "Cointegration and pairs trading"
+  },
+  "id": "q26"
+ },
+ {
+  "question": "What data mistakes make a historical test look better than real trading would have been?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "backtesting",
+   "heading": "Look-ahead and survivorship bias"
+  },
+  "id": "q27"
+ },
+ {
+  "question": "Why might a strategy that makes money on paper lose money once it trades for real?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "backtesting",
+   "heading": "Transaction costs and slippage"
+  },
+  "id": "q28"
+ },
+ {
+  "question": "If I try hundreds of parameter combinations and keep the best one, why can't I trust its performance?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "backtesting",
+   "heading": "Multiple testing and data snooping"
+  },
+  "id": "q29"
+ },
+ {
+  "question": "How do I price an American option by working backward from expiry in discrete steps?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "numerical_methods",
+   "heading": "Binomial trees"
+  },
+  "id": "q30"
+ },
+ {
+  "question": "Why does random-path simulation need a hundred times more samples to get ten times more accurate?",
+  "type": "paraphrase",
+  "gold": {
+   "doc": "numerical_methods",
+   "heading": "Monte Carlo simulation"
+  },
+  "id": "q31"
+ },
+ {
+  "question": "How does the Federal Reserve decide the discount rate?",
+  "type": "unanswerable",
+  "gold": null,
+  "id": "q32"
+ },
+ {
+  "question": "What is the best way to hedge currency risk for an emerging market bond portfolio?",
+  "type": "unanswerable",
+  "gold": null,
+  "id": "q33"
+ },
+ {
+  "question": "Explain how proof-of-work consensus secures a blockchain.",
+  "type": "unanswerable",
+  "gold": null,
+  "id": "q34"
+ },
+ {
+  "question": "What are the symptoms of a vitamin D deficiency?",
+  "type": "unanswerable",
+  "gold": null,
+  "id": "q35"
+ },
+ {
+  "question": "How do credit default swaps work?",
+  "type": "unanswerable",
+  "gold": null,
+  "id": "q36"
+ },
+ {
+  "question": "What is the recipe for sourdough bread?",
+  "type": "unanswerable",
+  "gold": null,
+  "id": "q37"
+ }
+]
