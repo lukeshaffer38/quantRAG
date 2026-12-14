@@ -84,17 +84,24 @@ st.write("Every answer comes with the exact passage it came from, so you can che
 if "question" not in st.session_state:
     st.session_state.question = ""
 
+
+def choose_example(text: str) -> None:
+    """Clicking an example fills the box and runs it straight away."""
+    st.session_state.question = text
+    st.session_state.run_now = True
+
+
 st.write("Try an example:")
 cols = st.columns(2)
 for i, ex in enumerate(EXAMPLES):
-    if cols[i % 2].button(ex, key=f"ex{i}", use_container_width=True):
-        st.session_state.question = ex
+    cols[i % 2].button(ex, key=f"ex{i}", use_container_width=True, on_click=choose_example, args=(ex,))
 
 with st.form("ask", clear_on_submit=False):
     q = st.text_input("Your question", key="question", placeholder="Type a question and press Enter")
     submitted = st.form_submit_button("Ask", type="primary")
 
-if q.strip() and (submitted or q == st.session_state.get("last_q")):
+run_now = st.session_state.pop("run_now", False)
+if q.strip() and (submitted or run_now or q == st.session_state.get("last_q")):
     st.session_state.last_q = q
     with st.spinner("Searching..."):
         ans = pipe.answer(q.strip())

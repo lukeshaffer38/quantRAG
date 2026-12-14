@@ -6,3 +6,4 @@ anthropic>=0.40
 pytest>=8.0
 # Optional (real dense embeddings; needs internet access to download the model once):
 # sentence-transformers>=3.0
+streamlit>=1.35
